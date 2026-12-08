@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"tertiary-fixed-dim":"#ffb597","on-error-container":"#93000a","surface-container-high":"#e2e7ff","tertiary-fixed":"#ffdbcd","surface-variant":"#dae2fd","surface-dim":"#d2d9f4","secondary":"#006a61","secondary-container":"#86f2e4","on-primary-container":"#c1beff","on-secondary-fixed-variant":"#005049","inverse-surface":"#283044","primary":"#2a14b4","primary-container":"#4338ca","on-tertiary-container":"#ffb393","error-container":"#ffdad6","surface-container-lowest":"#ffffff","surface-bright":"#faf8ff","on-tertiary":"#ffffff","on-surface-variant":"#464554","outline-variant":"#c7c4d7","on-secondary-fixed":"#00201d","surface":"#faf8ff","inverse-primary":"#c3c0ff","surface-container-highest":"#dae2fd","primary-fixed":"#e3dfff","on-surface":"#131b2e","secondary-fixed-dim":"#6bd8cb","background":"#faf8ff","secondary-fixed":"#89f5e7","on-tertiary-fixed":"#360f00","on-background":"#131b2e","error":"#ba1a1a","tertiary":"#692400","tertiary-container":"#8f3400","on-secondary":"#ffffff","on-primary-fixed-variant":"#372abf","surface-tint":"#5148d7","inverse-on-surface":"#eef0ff","outline":"#777586","surface-container":"#eaedff","on-primary-fixed":"#100069","on-error":"#ffffff","on-primary":"#ffffff","surface-container-low":"#f2f3ff","primary-fixed-dim":"#c3c0ff","on-tertiary-fixed-variant":"#7d2d00","on-secondary-container":"#006f66"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-2xl":"2rem","margin-lg":"2rem","space-lg":"1rem","space-sm":"0.5rem",margin:"1rem","space-md":"0.75rem","space-xl":"1.5rem","gutter-lg":"1.5rem","margin-md":"1.5rem","space-xs":"0.25rem",gutter:"1rem"},fontFamily:{"headline-lg":["Inter"],"body-lg":["Inter"],"label-sm":["Inter"],"body-md":["Inter"],"headline-xl-mobile":["Inter"],"headline-xl":["Inter"],"body-sm":["Inter"],"headline-md":["Inter"],"label-md":["Inter"],"title-md":["Inter"],"numeric-table":["Inter"]},fontSize:{"headline-lg":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"600"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"label-sm":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"600"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"headline-xl-mobile":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-xl":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"body-sm":["12px",{lineHeight:"16px",fontWeight:"400"}],"headline-md":["20px",{lineHeight:"28px",fontWeight:"600"}],"label-md":["14px",{lineHeight:"20px",fontWeight:"500"}],"title-md":["16px",{lineHeight:"24px",fontWeight:"600"}],"numeric-table":["13px",{lineHeight:"18px",fontWeight:"500"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-space-xl flex items-center gap-space-sm"><div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[20px]">local_shipping</span></div><span class="font-headline-md text-headline-md font-bold tracking-tight text-on-surface">LogiTrack</span></div><div class="px-space-md py-space-sm"><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-label-md text-label-md rounded-lg shadow-sm"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Dashboard</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="buat-pesanan" href="#"><span class="material-symbols-outlined text-[20px]">add_box</span><span>Buat Pesanan</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="pesanan-saya" href="#"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span>Pesanan Saya</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="retur-klaim" href="#"><span class="material-symbols-outlined text-[20px]">assignment_return</span><span>Retur &amp; Klaim</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="buku-alamat" href="#"><span class="material-symbols-outlined text-[20px]">contacts</span><span>Buku Alamat</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="saldo-cod" href="#"><span class="material-symbols-outlined text-[20px]">account_balance_wallet</span><span>Saldo &amp; COD</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="laporan" href="#"><span class="material-symbols-outlined text-[20px]">analytics</span><span>Laporan</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="pengaturan" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Pengaturan</span></a></nav></div></div><div class="p-space-md space-y-space-sm"><div class="bg-surface-container-low rounded-lg p-space-md"><div class="flex items-center justify-between mb-space-xs"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Saldo Aktif</span><span class="material-symbols-outlined text-secondary text-[16px]">payments</span></div><div class="font-headline-md text-headline-md text-on-surface font-semibold">Rp 4.850.000</div><div class="mt-space-xs flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant"><span>Pending COD</span><span class="font-numeric-table text-numeric-table font-semibold text-tertiary">Rp 1.240.000</span></div></div><div class="bg-surface-container rounded-lg p-space-md flex items-center justify-between"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary text-[20px]">support_agent</span><div><div class="font-label-md text-label-md text-on-surface">Bantuan CS</div><div class="font-body-sm text-body-sm text-on-surface-variant">Siap 24/7</div></div></div><span class="material-symbols-outlined text-outline text-[18px]">chevron_right</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-space-xl flex items-center justify-between"><div class="w-96 flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-xs rounded-lg"><span class="material-symbols-outlined text-outline text-[20px]">search</span><input class="w-full bg-transparent border-0 outline-none text-on-surface font-body-md text-body-md placeholder:text-outline-variant" placeholder="Cari berdasarkan nomor resi..." type="text"/></div><div class="flex items-center gap-space-lg"><button class="relative p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error"></span></button><div class="flex items-center gap-space-md pl-space-md"><div class="text-right hidden sm:block"><div class="font-label-md text-label-md text-on-surface">Budi Santoso</div><div class="font-body-sm text-body-sm text-on-surface-variant">Toko Berkah Jaya</div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface px-space-xl py-space-xl"><div class="flex flex-col w-full gap-space-xl">
+<!-- Header / Breadcrumb Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-lg">
+<div class="space-y-space-xs">
+<nav class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<span>Beranda</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span>Keuangan</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-semibold">Saldo &amp; COD</span>
+</nav>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">Saldo &amp; Rekonsiliasi COD</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+        Kelola saldo dompet logistik, pantau pencairan dana COD terverifikasi, dan pantau riwayat mutasi keuangan toko Anda.
+      </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-md">
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span>Sinkronisasi Bank: Otomatis (Real-time)</span>
+</div>
+<button class="inline-flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-surface-container-lowest text-on-surface shadow-sm hover:bg-surface-container-high transition-colors font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Unduh Laporan Bulanan</span>
+</button>
+</div>
+</div>
+<!-- Top Financial Cards -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Card 1: Saldo Aktif Dompet (Highlighted) -->
+<div class="lg:col-span-5 bg-gradient-to-br from-primary-container to-primary text-on-primary rounded-xl p-space-xl shadow-md flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-8 -bottom-8 w-44 h-44 rounded-full bg-surface-container-lowest/10 blur-xl pointer-events-none"></div>
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-primary-container">Saldo Aktif Dompet</span>
+<div class="p-1.5 rounded-lg bg-surface-container-lowest/15 backdrop-blur-sm">
+<span class="material-symbols-outlined text-[20px] text-on-primary">account_balance_wallet</span>
+</div>
+</div>
+<div class="font-headline-xl text-headline-xl font-bold tracking-tight mb-space-xs">Rp 4.850.000</div>
+<p class="font-body-sm text-body-sm text-on-primary-container">Tersedia untuk pembayaran ongkir &amp; operasional kurir</p>
+</div>
+<div class="mt-space-xl pt-space-md bg-surface-container-lowest/10 rounded-lg p-space-md backdrop-blur-sm">
+<div class="flex items-center gap-space-xs mb-space-md text-on-primary-container font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px]">account_balance</span>
+<span class="truncate">Tujuan: Bank Mandiri •••• 8829 (a.n Toko Berkah)</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<button class="inline-flex items-center justify-center gap-space-xs py-2 px-space-md rounded-lg bg-surface-container-lowest text-primary font-label-md text-label-md font-semibold hover:bg-surface-container-low transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>Top Up Saldo</span>
+</button>
+<button class="inline-flex items-center justify-center gap-space-xs py-2 px-space-md rounded-lg bg-surface-container-lowest/20 hover:bg-surface-container-lowest/30 text-on-primary font-label-md text-label-md transition-colors">
+<span class="material-symbols-outlined text-[18px]">send_money</span>
+<span>Tarik Dana</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2: COD Cair Bulan Ini -->
+<div class="lg:col-span-4 bg-surface-container-lowest rounded-xl p-space-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">COD Cair Bulan Ini (Oktober 2025)</span>
+<div class="p-1.5 rounded-lg bg-secondary-container/40 text-on-secondary-container">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+</div>
+</div>
+<div class="flex items-baseline gap-space-sm mb-space-xs">
+<span class="font-headline-xl text-headline-xl font-bold tracking-tight text-on-surface">Rp 38.650.000</span>
+<span class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+            +14.8%
+          </span>
+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-space-xs">
+<span>118 Paket Terbayar</span>
+<span>•</span>
+<span class="text-secondary font-medium">Rata-rata 2.4 Jam pasca-ePOD</span>
+</div>
+</div>
+<div class="mt-space-lg space-y-space-xs">
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Tingkat Sukses Pengantaran COD</span>
+<span class="font-semibold text-on-surface">96.2%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2.5 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 96.2%;"></div>
+</div>
+</div>
+</div>
+<!-- Card 3: Dana COD Tertahan / Pending -->
+<div class="lg:col-span-3 bg-surface-container-lowest rounded-xl p-space-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Dana COD Tertahan</span>
+<div class="p-1.5 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[20px]">pending_actions</span>
+</div>
+</div>
+<div class="font-headline-xl text-headline-xl font-bold tracking-tight text-on-surface mb-space-xs">Rp 1.240.000</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          4 Paket sedang dalam proses rekonsiliasi bersama mitra kurir.
+        </p>
+</div>
+<div class="mt-space-lg p-space-sm rounded-lg bg-surface-container-low flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-[18px]">schedule</span>
+<div class="min-w-0">
+<div class="font-label-sm text-label-sm text-on-surface-variant">Jadwal Settlement:</div>
+<div class="font-label-md text-label-md text-on-surface font-semibold truncate">Hari ini, 16:00 WIB</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Middle Section: Transaction History & Filters -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg md:p-space-xl space-y-space-lg">
+<!-- Section Title & Global Filter Controls -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div>
+<h2 class="font-title-md text-title-md font-semibold text-on-surface">Riwayat Transaksi &amp; Mutasi Finansial</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Catatan penerimaan COD, pemotongan ongkir kurir, dan mutasi saldo dompet.</p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm">
+<!-- Date Range Filter -->
+<div class="flex items-center gap-space-xs bg-surface-container-low px-space-md py-2 rounded-lg font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-outline">calendar_today</span>
+<span>01 Okt 2025 - 24 Okt 2025</span>
+<span class="material-symbols-outlined text-[16px] text-outline">arrow_drop_down</span>
+</div>
+<!-- Courier Select Filter -->
+<div class="flex items-center gap-space-xs bg-surface-container-low px-space-md py-2 rounded-lg font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-outline">local_shipping</span>
+<span>Semua Kurir</span>
+<span class="material-symbols-outlined text-[16px] text-outline">arrow_drop_down</span>
+</div>
+<!-- Export Dropdown -->
+<button class="flex items-center gap-space-xs bg-surface-container-high px-space-md py-2 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span>Ekspor Data</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Tabs Nav -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-space-xs">
+<button class="px-space-md py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md shadow-sm whitespace-nowrap">
+        Semua Mutasi (248)
+      </button>
+<button class="px-space-md py-2 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md whitespace-nowrap">
+        COD Cair (118)
+      </button>
+<button class="px-space-md py-2 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md whitespace-nowrap">
+        Ongkos Kirim (94)
+      </button>
+<button class="px-space-md py-2 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md whitespace-nowrap">
+        Top Up Saldo (26)
+      </button>
+<button class="px-space-md py-2 rounded-lg bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md whitespace-nowrap">
+        Penarikan Dana (10)
+      </button>
+</div>
+<!-- Table Container -->
+<div class="overflow-x-auto rounded-lg">
+<table class="w-full text-left font-body-md text-body-md">
+<thead class="bg-surface-container-low text-on-surface-variant uppercase font-label-sm text-label-sm tracking-wider">
+<tr>
+<th class="py-space-md px-space-md">Tanggal &amp; Waktu</th>
+<th class="py-space-md px-space-md">ID Transaksi &amp; Resi</th>
+<th class="py-space-md px-space-md">Jenis Mutasi</th>
+<th class="py-space-md px-space-md">Deskripsi / Keterangan</th>
+<th class="py-space-md px-space-md text-right">Nominal</th>
+<th class="py-space-md px-space-md text-center">Status</th>
+<th class="py-space-md px-space-md text-center">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface font-body-md text-body-md">
+<!-- Row 1: COD Cair -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md whitespace-nowrap font-numeric-table text-numeric-table">
+<div>24 Okt 2025</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">14:15 WIB</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap font-numeric-table text-numeric-table">
+<div class="flex items-center gap-space-xs">
+<span class="font-semibold">TRX-99214</span>
+<span class="text-on-surface-variant">•</span>
+<span class="text-primary font-medium">LT-88912401</span>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+</button>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">payments</span>
+                COD Cair
+              </span>
+</td>
+<td class="py-space-md px-space-md min-w-[240px]">
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm">Kurir A</span>
+<span>Pencairan COD Resi #LT-88912401</span>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap text-right font-numeric-table text-numeric-table font-semibold text-secondary">
+              + Rp 185.000
+            </td>
+<td class="py-space-md px-space-md whitespace-nowrap text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-container/50 text-secondary font-label-sm text-label-sm">
+                Berhasil
+              </span>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap text-center">
+<button class="p-1 rounded hover:bg-surface-container text-primary transition-colors" title="Detail Invoice">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</td>
+</tr>
+<!-- Row 2: Ongkir -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md whitespace-nowrap font-numeric-table text-numeric-table">
+<div>24 Okt 2025</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">11:30 WIB</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap font-numeric-table text-numeric-table">
+<div class="flex items-center gap-space-xs">
+<span class="font-semibold">TRX-99208</span>
+<span class="text-on-surface-variant">•</span>
+<span class="text-primary font-medium">LT-88911950</span>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+</button>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span>
+                Ongkir
+              </span>
+</td>
+<td class="py-space-md px-space-md min-w-[240px]">
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm">Kurir B</span>
+<span>Potongan Ongkir Reguler Jakarta-Surabaya</span>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap text-right font-numeric-table text-numeric-table font-semibold text-error">
+              - Rp 27.500
+            </td>
+<td class="py-space-md px-space-md whitespace-nowrap text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-container/50 text-secondary font-label-sm text-label-sm">
+                Berhasil
+              </span>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap text-center">
+<button class="p-1 rounded hover:bg-surface-container text-primary transition-colors" title="Detail Invoice">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</td>
+</tr>
+<!-- Row 3: Top Up Saldo -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md whitespace-nowrap font-numeric-table text-numeric-table">
+<div>23 Okt 2025</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">09:10 WIB</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap font-numeric-table text-numeric-table">
+<div class="flex items-center gap-space-xs">
+<span class="font-semibold">TRX-99175</span>
+<span class="text-on-surface-variant">•</span>
+<span class="text-outline font-medium">VA-BCA-901</span>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+</button>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">add_card</span>
+                Top Up
+              </span>
+</td>
+<td class="py-space-md px-space-md min-w-[240px]">
+<div>Top Up Saldo via Virtual Account BCA</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap text-right font-numeric-table text-numeric-table font-semibold text-secondary">
+              + Rp 1.500.000
+            </td>
+<td class="py-space-md px-space-md whitespace-nowrap text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-container/50 text-secondary font-label-sm text-label-sm">
+                Berhasil
+              </span>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap text-center">
+<button class="p-1 rounded hover:bg-surface-container text-primary transition-colors" title="Detail Invoice">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</td>
+</tr>
+<!-- Row 4: COD Cair -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md whitespace-nowrap font-numeric-table text-numeric-table">
+<div>22 Okt 2025</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">16:42 WIB</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap font-numeric-table text-numeric-table">
+<div class="flex items-center gap-space-xs">
+<span class="font-semibold">TRX-99142</span>
+<span class="text-on-surface-variant">•</span>
+<span class="text-primary font-medium">LT-88912099</span>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+</button>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">payments</span>
+                COD Cair
+              </span>
+</td>
+<td class="py-space-md px-space-md min-w-[240px]">
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm">Kurir C</span>
+<span>Pencairan COD Resi #LT-88912099</span>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap text-right font-numeric-table text-numeric-table font-semibold text-secondary">
+              + Rp 320.000
+            </td>
+<td class="py-space-md px-space-md whitespace-nowrap text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-container/50 text-secondary font-label-sm text-label-sm">
+                Berhasil
+              </span>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap text-center">
+<button class="p-1 rounded hover:bg-surface-container text-primary transition-colors" title="Detail Invoice">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</td>
+</tr>
+<!-- Row 5: Penarikan Dana -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md whitespace-nowrap font-numeric-table text-numeric-table">
+<div>21 Okt 2025</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">15:00 WIB</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap font-numeric-table text-numeric-table">
+<div class="flex items-center gap-space-xs">
+<span class="font-semibold">WD-77102</span>
+<span class="text-on-surface-variant">•</span>
+<span class="text-outline font-medium">MNDR-8829</span>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+</button>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">north_east</span>
+                Tarik Dana
+              </span>
+</td>
+<td class="py-space-md px-space-md min-w-[240px]">
+<div>Penarikan Saldo Toko ke Rekening Mandiri (Auto-Disbursement)</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap text-right font-numeric-table text-numeric-table font-semibold text-error">
+              - Rp 5.000.000
+            </td>
+<td class="py-space-md px-space-md whitespace-nowrap text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-container/50 text-secondary font-label-sm text-label-sm">
+                Berhasil
+              </span>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap text-center">
+<button class="p-1 rounded hover:bg-surface-container text-primary transition-colors" title="Detail Invoice">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</td>
+</tr>
+<!-- Row 6: Ongkir -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md whitespace-nowrap font-numeric-table text-numeric-table">
+<div>20 Okt 2025</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">10:05 WIB</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap font-numeric-table text-numeric-table">
+<div class="flex items-center gap-space-xs">
+<span class="font-semibold">TRX-99081</span>
+<span class="text-on-surface-variant">•</span>
+<span class="text-primary font-medium">LT-88910411</span>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+</button>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span>
+                Ongkir
+              </span>
+</td>
+<td class="py-space-md px-space-md min-w-[240px]">
+<div class="flex items-center gap-space-xs">
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm">Kurir A</span>
+<span>Ongkir Kargo Hemat Jakarta-Bandung (12kg)</span>
+</div>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap text-right font-numeric-table text-numeric-table font-semibold text-error">
+              - Rp 68.000
+            </td>
+<td class="py-space-md px-space-md whitespace-nowrap text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-secondary-container/50 text-secondary font-label-sm text-label-sm">
+                Berhasil
+              </span>
+</td>
+<td class="py-space-md px-space-md whitespace-nowrap text-center">
+<button class="p-1 rounded hover:bg-surface-container text-primary transition-colors" title="Detail Invoice">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Pagination -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-xs">
+<div class="font-body-sm text-body-sm text-on-surface-variant">
+        Menampilkan <span class="font-semibold text-on-surface">1 - 6</span> dari <span class="font-semibold text-on-surface">248</span> transaksi
+      </div>
+<div class="flex items-center gap-space-xs">
+<button class="p-2 rounded-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high disabled:opacity-50 transition-colors" disabled="">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-semibold flex items-center justify-center">1</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high font-label-md text-label-md flex items-center justify-center transition-colors">2</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high font-label-md text-label-md flex items-center justify-center transition-colors">3</button>
+<span class="px-1 text-on-surface-variant">...</span>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high font-label-md text-label-md flex items-center justify-center transition-colors">42</button>
+<button class="p-2 rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Below Section: Line Chart "Tren COD Cair" -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg md:p-space-xl">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md mb-space-xl">
+<div>
+<h2 class="font-title-md text-title-md font-semibold text-on-surface">Tren Pencairan COD 30 Hari Terakhir</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Visualisasi perputaran dana cash on delivery yang telah masuk ke saldo toko Anda.</p>
+</div>
+<div class="inline-flex p-1 bg-surface-container-low rounded-lg">
+<button class="px-space-md py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors">7 Hari Terakhir</button>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-primary font-semibold font-label-md text-label-md shadow-sm">30 Hari Terakhir</button>
+<button class="px-space-md py-1.5 rounded-lg text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors">Bulan Ini</button>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- High Fidelity SVG Chart -->
+<div class="lg:col-span-9 w-full relative">
+<div class="w-full h-72">
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 700 240">
+<defs>
+<lineargradient id="areaGradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#4338ca" stop-opacity="0.25"></stop>
+<stop offset="100%" stop-color="#4338ca" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Horizontal Grid lines -->
+<line stroke="#eaedff" stroke-dasharray="4 4" stroke-width="1" x1="45" x2="690" y1="20" y2="20"></line>
+<line stroke="#eaedff" stroke-dasharray="4 4" stroke-width="1" x1="45" x2="690" y1="80" y2="80"></line>
+<line stroke="#eaedff" stroke-dasharray="4 4" stroke-width="1" x1="45" x2="690" y1="140" y2="140"></line>
+<line stroke="#eaedff" stroke-width="1" x1="45" x2="690" y1="200" y2="200"></line>
+<!-- Y Axis Labels -->
+<text fill="#777586" font-family="Inter" font-size="10" text-anchor="end" x="35" y="24">Rp 3 Jt</text>
+<text fill="#777586" font-family="Inter" font-size="10" text-anchor="end" x="35" y="84">Rp 2 Jt</text>
+<text fill="#777586" font-family="Inter" font-size="10" text-anchor="end" x="35" y="144">Rp 1 Jt</text>
+<text fill="#777586" font-family="Inter" font-size="10" text-anchor="end" x="35" y="204">Rp 0</text>
+<!-- Chart Filled Area -->
+<path d="M 60,170 C 130,160 170,110 230,120 C 290,130 330,70 400,95 C 470,120 520,30 580,30 C 630,30 650,85 680,75 L 680,200 L 60,200 Z" fill="url(#areaGradient)"></path>
+<!-- Chart Smooth Line -->
+<path d="M 60,170 C 130,160 170,110 230,120 C 290,130 330,70 400,95 C 470,120 520,30 580,30 C 630,30 650,85 680,75" fill="none" stroke="#4338ca" stroke-linecap="round" stroke-width="3"></path>
+<!-- Secondary Comparison Line (Kurir B/C aggregate) -->
+<path d="M 60,185 C 130,180 180,160 230,150 C 300,140 340,130 400,140 C 470,150 510,110 580,105 C 640,100 660,120 680,115" fill="none" stroke="#006a61" stroke-dasharray="3 3" stroke-width="2"></path>
+<!-- Highlight Peak Node (20 Okt) -->
+<line stroke="#4338ca" stroke-dasharray="2 2" stroke-width="1.5" x1="580" x2="580" y1="30" y2="200"></line>
+<circle cx="580" cy="30" fill="#ffffff" r="6" stroke="#4338ca" stroke-width="3.5"></circle>
+<!-- X Axis Dates -->
+<text fill="#777586" font-family="Inter" font-size="11" text-anchor="middle" x="60" y="222">01 Okt</text>
+<text fill="#777586" font-family="Inter" font-size="11" text-anchor="middle" x="180" y="222">05 Okt</text>
+<text fill="#777586" font-family="Inter" font-size="11" text-anchor="middle" x="310" y="222">10 Okt</text>
+<text fill="#777586" font-family="Inter" font-size="11" text-anchor="middle" x="440" y="222">15 Okt</text>
+<text fill="#131b2e" font-family="Inter" font-size="11" font-weight="600" text-anchor="middle" x="580" y="222">20 Okt</text>
+<text fill="#777586" font-family="Inter" font-size="11" text-anchor="middle" x="670" y="222">24 Okt</text>
+</svg>
+<!-- Interactive Tooltip Simulation -->
+<div class="absolute top-2 right-16 md:right-28 bg-inverse-surface text-inverse-on-surface px-space-md py-space-xs rounded-lg shadow-lg font-label-sm text-label-sm pointer-events-none transform -translate-x-1/2">
+<div class="font-semibold text-secondary-fixed">20 Okt 2025: Rp 2.850.000</div>
+<div class="text-surface-variant font-normal">14 paket terkonfirmasi ePOD</div>
+</div>
+</div>
+<div class="flex items-center justify-center gap-space-lg mt-space-md font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+<span>Total COD Cair</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="w-3 h-0.5 bg-secondary border-t border-dashed border-secondary"></span>
+<span>Rata-rata 7 Hari Lalu</span>
+</div>
+</div>
+</div>
+<!-- Stat Callouts on Right -->
+<div class="lg:col-span-3 space-y-space-md">
+<div class="p-space-md rounded-xl bg-surface-container-low">
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-space-xs">Total Cair 30 Hari</div>
+<div class="font-headline-md text-headline-md font-bold text-on-surface">Rp 42.150.000</div>
+<div class="font-body-sm text-body-sm text-secondary font-medium mt-1">100% terserap ke rekening</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low">
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-space-xs">Hari Tertinggi</div>
+<div class="font-headline-md text-headline-md font-bold text-on-surface">Rp 2.850.000</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-1">20 Okt 2025 (Puncak Promo)</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low">
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-space-xs">Rata-rata Harian</div>
+<div class="font-headline-md text-headline-md font-bold text-on-surface">Rp 1.405.000</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant mt-1">~5.2 paket COD / hari</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Information / Settlement Notice Banner -->
+<div class="rounded-xl bg-surface-container p-space-lg flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center text-on-primary shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<div class="space-y-space-xs">
+<div class="font-label-md text-label-md font-semibold text-on-surface">
+        Jadwal Otomatisasi Pencairan COD LogiTrack
+      </div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        Dana COD dari mitra <span class="font-medium text-on-surface">Kurir A</span>, <span class="font-medium text-on-surface">Kurir B</span>, dan <span class="font-medium text-on-surface">Kurir C</span> dicairkan otomatis 2 kali sehari (Pukul 10:00 WIB dan 16:00 WIB) setelah pembeli menerima paket dan bukti serah terima (<span class="italic font-medium">electronic proof of delivery</span> / ePOD) terkonfirmasi. Bebas biaya admin rekonsiliasi.
+      </p>
+</div>
+</div>
+</div></main></div></body></html>

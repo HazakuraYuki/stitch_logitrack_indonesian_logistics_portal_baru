@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>LogiTrack Indonesia - Agregator Logistik &amp; Pengiriman</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "error": "#ba1a1a", "primary": "#2a14b4", "surface-bright": "#faf8ff", "on-tertiary-container": "#ffb393", "on-background": "#131b2e", "tertiary-fixed": "#ffdbcd", "surface-container-low": "#f2f3ff", "surface-container-highest": "#dae2fd", "primary-fixed": "#e3dfff", "outline-variant": "#c7c4d7", "surface-tint": "#5148d7", "tertiary-container": "#8f3400", "on-primary-container": "#c1beff", "on-secondary-container": "#006f66", "tertiary": "#692400", "on-primary-fixed-variant": "#372abf", "on-tertiary-fixed": "#360f00", "secondary": "#006a61", "surface-container-lowest": "#ffffff", "on-tertiary": "#ffffff", "on-error-container": "#93000a", "on-error": "#ffffff", "secondary-container": "#86f2e4", "on-primary": "#ffffff", "surface-dim": "#d2d9f4", "on-surface-variant": "#464554", "tertiary-fixed-dim": "#ffb597", "surface": "#faf8ff", "outline": "#777586", "inverse-primary": "#c3c0ff", "primary-fixed-dim": "#c3c0ff", "inverse-surface": "#283044", "on-secondary-fixed": "#00201d", "surface-container": "#eaedff", "surface-container-high": "#e2e7ff", "surface-variant": "#dae2fd", "error-container": "#ffdad6", "on-surface": "#131b2e", "background": "#faf8ff", "on-secondary": "#ffffff", "primary-container": "#4338ca", "secondary-fixed-dim": "#6bd8cb", "secondary-fixed": "#89f5e7", "on-secondary-fixed-variant": "#005049", "on-primary-fixed": "#100069", "on-tertiary-fixed-variant": "#7d2d00", "inverse-on-surface": "#eef0ff" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "gutter-lg": "1.5rem", "margin": "1rem", "space-xl": "1.5rem", "space-2xl": "2rem", "margin-lg": "2rem", "space-md": "0.75rem", "margin-md": "1.5rem", "space-lg": "1rem", "gutter": "1rem", "space-sm": "0.5rem" }, "fontFamily": { "title-md": ["Inter"], "body-md": ["Inter"], "label-sm": ["Inter"], "headline-lg": ["Inter"], "body-sm": ["Inter"], "numeric-table": ["Inter"], "body-lg": ["Inter"], "label-md": ["Inter"], "headline-xl-mobile": ["Inter"], "headline-xl": ["Inter"], "headline-md": ["Inter"] }, "fontSize": { "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "numeric-table": ["13px", { "lineHeight": "18px", "fontWeight": "500" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "headline-xl-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest border-b border-surface-container shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 w-full max-w-7xl mx-auto px-margin-md lg:px-margin-lg flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><img alt="LogiTrack Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAivYMOmdjb4QYzDlnvL3Fo-cydvlJ37PX1mlkwkI5jm1h2QwQz1ZmV_JqFiq7575vKSQG4i4Kk28hHXFYs40AzLfJMV0UhCO4HSjoImdHF5ge21dcg7YijWt5SSfLD0XGMCyP0My4_SxsL3y50kv_ICB_XaULY2pA0F7ABURtCqIcZhADWyLHQBhJcSlMaXqfuI_RlDTJP_cAkw9SVFPcCJqswstj17eyPW0D1iGg"/><span class="font-title-md text-title-md text-on-surface tracking-tight">LogiTrack</span></div><nav class="hidden md:flex items-center gap-space-2xl" data-active-classes="text-primary-container font-label-md font-semibold"><a aria-current="page" class="transition-colors py-space-xs text-primary-container font-label-md font-semibold" data-path="cek-ongkir" href="#">Cek Ongkir</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-space-xs" data-path="lacak-resi" href="#">Lacak Resi</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-space-xs" data-path="verifikasi-resi" href="#">Verifikasi Resi</a></nav><div class="flex items-center gap-space-md"><a class="inline-flex items-center justify-center h-10 px-space-lg rounded-lg border border-surface-container font-label-md text-label-md text-on-surface hover:bg-surface-container-low transition-colors" data-path="login" href="#">Masuk</a><a class="inline-flex items-center justify-center h-10 px-space-xl rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:bg-primary transition-colors shadow-sm" data-path="daftar" href="#">Daftar Gratis</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface flex-1"><div class="flex flex-col w-full">
+<!-- Hero Section -->
+<section class="relative w-full bg-[#F8FAFC] overflow-hidden py-12 lg:py-20">
+<!-- Subtle Blueprint / Grid Background -->
+<div class="absolute inset-0 pointer-events-none opacity-40">
+<svg class="w-full h-full" height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="40" id="logitrack-hero-grid" patternunits="userSpaceOnUse" width="40">
+<path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="1"></path>
+</pattern>
+</defs>
+<rect fill="url(#logitrack-hero-grid)" height="100%" width="100%"></rect>
+</svg>
+</div>
+<!-- Soft Accent Ambient Glow -->
+<div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-primary/5 blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 right-0 w-80 h-80 rounded-full bg-secondary/5 blur-3xl pointer-events-none"></div>
+<div class="relative max-w-7xl mx-auto px-margin-md lg:px-margin-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+<!-- Left Column: Copy & Value Proposition -->
+<div class="lg:col-span-7 flex flex-col items-start">
+<!-- Value Badges -->
+<div class="flex flex-wrap items-center gap-2 mb-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-[#E2E8F0] shadow-sm font-label-sm text-label-sm text-[#0F172A]">
+<span class="material-symbols-outlined text-[16px] text-primary-container" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+              Multi-Kurir Terpercaya
+            </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-[#E2E8F0] shadow-sm font-label-sm text-label-sm text-[#0F172A]">
+<span class="material-symbols-outlined text-[16px] text-[#0D9488]" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+              Proteksi COD Pintar
+            </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EEF2FF] border border-primary/20 font-label-sm text-label-sm text-primary-container font-semibold">
+<span class="material-symbols-outlined text-[16px]">bolt</span>
+              Gratis untuk Publik
+            </span>
+</div>
+<!-- Main Headline -->
+<h1 class="font-headline-xl text-headline-xl text-[#0F172A] tracking-tight leading-tight mb-5">
+            Kirim Paket Multi-Ekspedisi Lebih Mudah &amp; Lacak Tanpa Ribet
+          </h1>
+<!-- Subheadline -->
+<p class="font-body-lg text-body-lg text-[#475569] leading-relaxed mb-8 max-w-2xl">
+            Agregator logistik pintar untuk pengiriman paket, manajemen COD terpercaya, dan pelacakan resi instan tanpa wajib registrasi akun.
+          </p>
+<!-- CTAs -->
+<div class="flex flex-wrap items-center gap-4 mb-8">
+<a class="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-lg bg-primary-container hover:bg-primary text-white font-label-md text-label-md transition-all duration-150 shadow-sm hover:shadow active:scale-[0.99]" data-path="daftar" href="#">
+<span>Daftar Gratis</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-1.5 h-11 px-4 text-[#475569] hover:text-[#0F172A] font-label-md text-label-md transition-colors group" href="#perbandingan-akses">
+<span>Pelajari Fitur Member</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">trending_flat</span>
+</a>
+</div>
+<!-- Mini Trust Indicator -->
+<div class="flex items-center gap-3 pt-6 border-t border-[#E2E8F0] w-full">
+<div class="flex -space-x-1.5">
+<div class="w-8 h-8 rounded-full bg-[#EEF2FF] border-2 border-white flex items-center justify-center font-label-sm text-[11px] font-bold text-primary-container shadow-sm">
+                A
+              </div>
+<div class="w-8 h-8 rounded-full bg-[#F0FDFA] border-2 border-white flex items-center justify-center font-label-sm text-[11px] font-bold text-[#0D9488] shadow-sm">
+                B
+              </div>
+<div class="w-8 h-8 rounded-full bg-[#FEF3C7] border-2 border-white flex items-center justify-center font-label-sm text-[11px] font-bold text-[#D97706] shadow-sm">
+                C
+              </div>
+</div>
+<p class="font-body-sm text-body-sm text-[#475569]">
+              Terhubung dengan <strong class="text-[#0F172A]">Kurir A</strong>, <strong class="text-[#0F172A]">Kurir B</strong>, <strong class="text-[#0F172A]">Kurir C</strong> dan ekspedisi unggulan lainnya.
+            </p>
+</div>
+</div>
+<!-- Right Column: Interactive Quick Utility Card -->
+<div class="lg:col-span-5 w-full">
+<div class="bg-white rounded-lg border border-[#E2E8F0] shadow-sm p-6 relative">
+<!-- Functional Tab Header -->
+<div class="grid grid-cols-2 p-1 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] mb-5">
+<button class="py-2.5 px-3 rounded-lg font-label-md text-label-md flex items-center justify-center gap-1.5 transition-all bg-white text-primary-container font-semibold shadow-sm" id="tab-cek-ongkir-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">calculate</span>
+<span>Cek Ongkir</span>
+</button>
+<button class="py-2.5 px-3 rounded-lg font-label-md text-label-md flex items-center justify-center gap-1.5 transition-all text-[#64748B] hover:text-[#0F172A]" id="tab-lacak-resi-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">travel_explore</span>
+<span>Lacak Resi</span>
+</button>
+</div>
+<!-- Tab Content 1: Cek Ongkir Panel -->
+<div class="space-y-4" id="panel-cek-ongkir">
+<!-- Route Row -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div class="space-y-1">
+<label class="block font-label-sm text-label-sm text-[#0F172A]">Kota Asal</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-[18px] text-[#94A3B8]">pin_drop</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg border border-[#CBD5E1] bg-white text-[#0F172A] font-body-sm text-body-sm focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary/10 transition-colors" placeholder="Kota atau kecamatan asal" type="text" value="Jakarta Selatan, DKI Jakarta"/>
+</div>
+</div>
+<div class="space-y-1">
+<label class="block font-label-sm text-label-sm text-[#0F172A]">Kota Tujuan</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-[18px] text-[#94A3B8]">navigation</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg border border-[#CBD5E1] bg-white text-[#0F172A] font-body-sm text-body-sm focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary/10 transition-colors" placeholder="Kota atau kecamatan tujuan" type="text" value="Surabaya, Jawa Timur"/>
+</div>
+</div>
+</div>
+<!-- Weight & Dimension Row -->
+<div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-end">
+<div class="sm:col-span-5 space-y-1">
+<label class="block font-label-sm text-label-sm text-[#0F172A]">Berat (gram)</label>
+<div class="relative">
+<input class="w-full h-10 px-3 rounded-lg border border-[#CBD5E1] bg-white text-[#0F172A] font-numeric-table text-numeric-table focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary/10" type="number" value="1000"/>
+<span class="absolute right-3 top-2.5 font-body-sm text-body-sm text-[#94A3B8]">gr</span>
+</div>
+</div>
+<div class="sm:col-span-7 space-y-1">
+<label class="block font-label-sm text-label-sm text-[#0F172A]">Dimensi P × L × T (cm)</label>
+<div class="grid grid-cols-3 gap-1.5">
+<input class="w-full h-10 text-center rounded-lg border border-[#CBD5E1] bg-white text-[#0F172A] font-numeric-table text-numeric-table focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary/10" placeholder="P" title="Panjang (cm)" type="number" value="20"/>
+<input class="w-full h-10 text-center rounded-lg border border-[#CBD5E1] bg-white text-[#0F172A] font-numeric-table text-numeric-table focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary/10" placeholder="L" title="Lebar (cm)" type="number" value="15"/>
+<input class="w-full h-10 text-center rounded-lg border border-[#CBD5E1] bg-white text-[#0F172A] font-numeric-table text-numeric-table focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary/10" placeholder="T" title="Tinggi (cm)" type="number" value="10"/>
+</div>
+</div>
+</div>
+<!-- Submit Action Button -->
+<button class="w-full h-10 mt-2 rounded-lg bg-primary-container hover:bg-primary text-white font-label-md text-label-md font-semibold flex items-center justify-center gap-2 shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">search</span>
+<span>Cek Ongkir</span>
+</button>
+<!-- Fictional Preview Snippet -->
+<div class="pt-3 border-t border-[#E2E8F0]">
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0]">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-body-sm text-body-sm text-[#475569]">Tersedia Kurir A, Kurir B, Kurir C</span>
+</div>
+<div class="font-label-sm text-label-sm font-semibold text-[#0F172A]">
+                    Mulai <span class="text-primary-container font-numeric-table text-numeric-table">Rp 9.000</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Tab Content 2: Lacak Resi Panel (Hidden by default, toggled via JS) -->
+<div class="space-y-4 hidden" id="panel-lacak-resi">
+<div class="space-y-1">
+<label class="block font-label-sm text-label-sm text-[#0F172A]">Nomor Resi / AWB</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-[18px] text-[#94A3B8]">barcode_scanner</span>
+<input class="w-full h-10 pl-9 pr-3 rounded-lg border border-[#CBD5E1] bg-white text-[#0F172A] font-body-sm text-body-sm focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary/10 transition-colors uppercase tracking-wider" placeholder="Contoh: LGT-982348123" type="text"/>
+</div>
+</div>
+<div class="space-y-1">
+<label class="block font-label-sm text-label-sm text-[#0F172A]">Pilih Ekspedisi (Opsional)</label>
+<select class="w-full h-10 px-3 rounded-lg border border-[#CBD5E1] bg-white text-[#0F172A] font-body-sm text-body-sm focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary/10">
+<option value="auto">Deteksi Otomatis (Kurir A / B / C)</option>
+<option value="kurir-a">Kurir A Express</option>
+<option value="kurir-b">Kurir B Logistik</option>
+<option value="kurir-c">Kurir C Cargo</option>
+</select>
+</div>
+<button class="w-full h-10 mt-1 rounded-lg bg-primary-container hover:bg-primary text-white font-label-md text-label-md font-semibold flex items-center justify-center gap-2 shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">radar</span>
+<span>Lacak Paket</span>
+</button>
+<div class="p-3 bg-[#EEF2FF] rounded-lg border border-primary/20 text-[#4338CA] flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] shrink-0 mt-0.5">info</span>
+<p class="font-body-sm text-body-sm text-[#3730A3] leading-relaxed">
+                  Mendukung pelacakan resi Kurir A, Kurir B, Kurir C secara instan tanpa login.
+                </p>
+</div>
+</div>
+<!-- Bottom Footnote Inside Card -->
+<div class="mt-4 pt-3 flex items-center justify-between text-[#94A3B8] font-body-sm text-[11px]">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">verified</span>
+                Data Real-Time Terverifikasi
+              </span>
+<span>Terupdate Otomatis 24/7</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Perbandingan Akses Pengguna -->
+<section class="w-full py-16 lg:py-24 bg-white border-y border-[#E2E8F0]" id="perbandingan-akses">
+<div class="max-w-7xl mx-auto px-margin-md lg:px-margin-lg">
+<!-- Section Header -->
+<div class="text-center max-w-3xl mx-auto mb-12 lg:mb-16">
+<span class="inline-block px-3 py-1 mb-3 rounded-full bg-[#EEF2FF] font-label-sm text-label-sm font-semibold text-primary-container tracking-wide uppercase">
+          Bandingkan Fitur Pengguna
+        </span>
+<h2 class="font-headline-lg text-headline-lg text-[#0F172A] tracking-tight mb-3">
+          Solusi Fleksibel untuk Kebutuhan Pengiriman Anda
+        </h2>
+<p class="font-body-lg text-body-lg text-[#475569]">
+          Gunakan fitur cepat tanpa registrasi atau optimalkan operasional bisnis Anda sebagai member terdaftar.
+        </p>
+</div>
+<!-- 2-Column Comparison Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch max-w-5xl mx-auto">
+<!-- Card 1: Publik / Tanpa Akun -->
+<div class="bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] p-6 lg:p-8 flex flex-col justify-between shadow-sm relative hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="inline-flex items-center px-2.5 py-1 rounded bg-[#E2E8F0] font-label-sm text-label-sm text-[#475569] font-medium">
+                Akses Instan
+              </span>
+<span class="font-label-sm text-label-sm text-[#94A3B8]">Tanpa Login</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-[#0F172A] mb-2">Tanpa Akun (Publik)</h3>
+<p class="font-body-md text-body-md text-[#475569] mb-6 leading-relaxed">
+              Akses cepat untuk kebutuhan pengiriman kasual tanpa perlu membuat akun atau mengisi form pendaftaran.
+            </p>
+<ul class="space-y-3.5 mb-8">
+<li class="flex items-start gap-3">
+<span class="w-5 h-5 rounded-full bg-[#DCFCE7] text-[#16A34A] flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<span class="font-body-md text-body-md text-[#0F172A]">Cek ongkir multi-kurir secara langsung</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-5 h-5 rounded-full bg-[#DCFCE7] text-[#16A34A] flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<span class="font-body-md text-body-md text-[#0F172A]">Lacak resi pengiriman real-time</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-5 h-5 rounded-full bg-[#DCFCE7] text-[#16A34A] flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<span class="font-body-md text-body-md text-[#0F172A]">Verifikasi keaslian resi &amp; deteksi penipuan</span>
+</li>
+</ul>
+</div>
+<div class="pt-6 border-t border-[#E2E8F0]">
+<p class="font-body-sm text-body-sm text-[#64748B] flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">info</span>
+              Tanpa syarat pendaftaran, langsung dapat digunakan.
+            </p>
+</div>
+</div>
+<!-- Card 2: Member Bisnis (Highlighted) -->
+<div class="bg-white rounded-lg border-2 border-primary-container p-6 lg:p-8 flex flex-col justify-between shadow-md relative hover:shadow-xl transition-all">
+<!-- Top Accent Badge -->
+<div class="absolute -top-3 left-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container text-white font-label-sm text-label-sm font-semibold shadow-sm">
+<span class="material-symbols-outlined text-[14px]">star</span>
+              Rekomendasi Seller &amp; Bisnis
+            </span>
+</div>
+<div>
+<div class="flex items-center justify-between mb-4 mt-2">
+<span class="inline-flex items-center px-2.5 py-1 rounded bg-[#EEF2FF] font-label-sm text-label-sm text-primary-container font-semibold">
+                Fitur Lengkap
+              </span>
+<span class="font-numeric-table text-numeric-table font-semibold text-[#0D9488]">100% Gratis Bergabung</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-[#0F172A] mb-2">Dengan Akun (Member Bisnis)</h3>
+<p class="font-body-md text-body-md text-[#475569] mb-6 leading-relaxed">
+              Platform terpadu untuk pemilik toko online, UMKM, dan pengirim rutin dengan integrasi penuh.
+            </p>
+<ul class="space-y-3.5 mb-8">
+<li class="flex items-start gap-3">
+<span class="w-5 h-5 rounded-full bg-[#EEF2FF] text-primary-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<span class="font-body-md text-body-md text-[#0F172A]">Buat pesanan &amp; request pickup kurir otomatis</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-5 h-5 rounded-full bg-[#EEF2FF] text-primary-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<span class="font-body-md text-body-md text-[#0F172A]">Cetak label pengiriman dengan kode QR standar</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-5 h-5 rounded-full bg-[#EEF2FF] text-primary-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<span class="font-body-md text-body-md text-[#0F172A]"><strong class="font-semibold text-primary-container">Skor risiko COD</strong> (analisis keandalan pembeli)</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-5 h-5 rounded-full bg-[#EEF2FF] text-primary-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<span class="font-body-md text-body-md text-[#0F172A]">Manajemen retur &amp; klaim asuransi terpadu</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="w-5 h-5 rounded-full bg-[#EEF2FF] text-primary-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<span class="font-body-md text-body-md text-[#0F172A]">Laporan analitik performa logistik &amp; biaya</span>
+</li>
+</ul>
+</div>
+<div class="pt-6 border-t border-[#E2E8F0] space-y-3">
+<a class="w-full h-11 rounded-lg bg-primary-container hover:bg-primary text-white font-label-md text-label-md font-semibold flex items-center justify-center gap-2 transition-all shadow-sm" data-path="daftar" href="#">
+<span>Daftar Sebagai Member</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<p class="text-center font-body-sm text-[12px] text-[#64748B]">
+              Aktivasi instan tanpa biaya bulanan tersembunyi.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: 5 Fitur Unggulan LogiTrack -->
+<section class="w-full py-16 lg:py-24 bg-[#F8FAFC]">
+<div class="max-w-7xl mx-auto px-margin-md lg:px-margin-lg">
+<!-- Section Header -->
+<div class="text-center max-w-3xl mx-auto mb-14">
+<span class="inline-block px-3 py-1 mb-3 rounded-full bg-[#86f2e4]/30 font-label-sm text-label-sm font-semibold text-[#006a61] uppercase tracking-wide">
+          Solusi Unggulan
+        </span>
+<h2 class="font-headline-lg text-headline-lg text-[#0F172A] tracking-tight mb-3">
+          Fitur Pintar untuk Efisiensi Logistik Maksimal
+        </h2>
+<p class="font-body-lg text-body-lg text-[#475569]">
+          Teknologi modern yang dirancang untuk menekan angka retur dan mempercepat proses pengiriman.
+        </p>
+</div>
+<!-- 5-item Bento Grid: 3 top row, 2 wide bottom row -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
+<!-- Feature 1: Skor Risiko COD -->
+<div class="bg-white rounded-lg border border-[#E2E8F0] p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-lg bg-[#FEF3C7] text-[#D97706] flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[26px]">analytics</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-[#0F172A] mb-2">Skor Risiko COD</h3>
+<p class="font-body-md text-body-md text-[#475569] leading-relaxed">
+              Evaluasi tingkat keberhasilan pengiriman COD berdasarkan histori wilayah dan perilaku penerima untuk meminimalkan retur.
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-[#F1F5F9] flex items-center justify-between text-[#64748B] font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#16A34A]"></span> Proteksi Margin
+            </span>
+<span class="font-numeric-table text-numeric-table font-semibold text-[#0F172A]">↓ Retur hingga 35%</span>
+</div>
+</div>
+<!-- Feature 2: Konfirmasi WhatsApp Sebelum Kirim -->
+<div class="bg-white rounded-lg border border-[#E2E8F0] p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-lg bg-[#DCFCE7] text-[#16A34A] flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[26px]">chat</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-[#0F172A] mb-2">Konfirmasi WhatsApp Sebelum Kirim</h3>
+<p class="font-body-md text-body-md text-[#475569] leading-relaxed">
+              Notifikasi otomatis ke pembeli untuk memastikan alamat valid dan penerima siap menerima paket serta menyiapkan dana COD.
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-[#F1F5F9] flex items-center justify-between text-[#64748B] font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#0D9488]"></span> Notifikasi Realtime
+            </span>
+<span class="text-[#0F172A] font-medium">Auto-Template</span>
+</div>
+</div>
+<!-- Feature 3: Label QR & Verifikasi Keaslian Resi -->
+<div class="bg-white rounded-lg border border-[#E2E8F0] p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-lg bg-[#EEF2FF] text-primary-container flex items-center justify-center mb-5">
+<span class="material-symbols-outlined text-[26px]">qr_code_2</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-[#0F172A] mb-2">Label QR &amp; Verifikasi Keaslian Resi</h3>
+<p class="font-body-md text-body-md text-[#475569] leading-relaxed">
+              Barcode dan QR code unik pada setiap label pengiriman untuk mencegah pemalsuan resi dan memudahkan pemindaian kurir ekspedisi.
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-[#F1F5F9] flex items-center justify-between text-[#64748B] font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span> Anti-Fraud
+            </span>
+<span class="text-[#0F172A] font-medium">Standard ISO</span>
+</div>
+</div>
+</div>
+<!-- Bottom Row: 2 Wider Items -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Feature 4: Tracking Interaktif untuk Penerima -->
+<div class="bg-white rounded-lg border border-[#E2E8F0] p-6 lg:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col sm:flex-row items-start gap-5">
+<div class="w-12 h-12 rounded-lg bg-[#F0FDFA] text-[#0D9488] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[26px]">share_location</span>
+</div>
+<div class="flex-1">
+<h3 class="font-headline-md text-headline-md text-[#0F172A] mb-2">Tracking Interaktif untuk Penerima</h3>
+<p class="font-body-md text-body-md text-[#475569] leading-relaxed mb-4">
+              Laman pelacakan live dengan estimasi kedatangan akurat yang bisa dibagikan langsung ke pelanggan dengan branding toko Anda sendiri.
+            </p>
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#F8FAFC] border border-[#E2E8F0] font-label-sm text-label-sm text-[#475569]">
+<span class="material-symbols-outlined text-[16px] text-secondary">link</span>
+              Link pelacakan mandiri tanpa wajib login
+            </div>
+</div>
+</div>
+<!-- Feature 5: Bukti Terima Digital (ePOD) -->
+<div class="bg-white rounded-lg border border-[#E2E8F0] p-6 lg:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col sm:flex-row items-start gap-5">
+<div class="w-12 h-12 rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[26px]">draw</span>
+</div>
+<div class="flex-1">
+<h3 class="font-headline-md text-headline-md text-[#0F172A] mb-2">Bukti Terima Digital (ePOD)</h3>
+<p class="font-body-md text-body-md text-[#475569] leading-relaxed mb-4">
+              Dokumentasi tanda tangan dan foto penerima tersimpan rapi di cloud, mempermudah klaim jika terjadi kendala pengiriman atau komplain barang.
+            </p>
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#F8FAFC] border border-[#E2E8F0] font-label-sm text-label-sm text-[#475569]">
+<span class="material-symbols-outlined text-[16px] text-primary-container">cloud_done</span>
+              Arsip digital tersimpan aman &amp; instan
+            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Call to Action Banner -->
+<section class="w-full py-16 bg-[#F8FAFC]">
+<div class="max-w-7xl mx-auto px-margin-md lg:px-margin-lg">
+<div class="relative overflow-hidden rounded-xl bg-gradient-to-r from-primary-container via-[#3730A3] to-[#1E1B4B] p-8 lg:p-12 text-white shadow-lg">
+<!-- Subtle Vector Graphic Elements -->
+<div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-white/5 blur-2xl pointer-events-none"></div>
+<div class="absolute -left-12 -bottom-12 w-48 h-48 rounded-full bg-[#0D9488]/20 blur-xl pointer-events-none"></div>
+<div class="relative z-10 max-w-3xl flex flex-col items-start">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-sm text-white/90 font-label-sm text-label-sm mb-4">
+<span class="w-2 h-2 rounded-full bg-[#86f2e4]"></span>
+            Solusi Agregasi Logistik Nomor 1 untuk UMKM
+          </div>
+<h2 class="font-headline-xl text-headline-xl text-white tracking-tight mb-4">
+            Mulai Kirim Paket Lebih Cerdas Bersama LogiTrack
+          </h2>
+<p class="font-body-lg text-body-lg text-white/80 leading-relaxed mb-8 max-w-2xl">
+            Tingkatkan kecepatan fulfillment, kurangi risiko retur pesanan COD, dan nikmati diskon ongkir eksklusif dari berbagai ekspedisi dalam satu dashboard terpusat.
+          </p>
+<div class="flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center justify-center gap-2 h-11 px-7 rounded-lg bg-white hover:bg-slate-100 text-primary-container font-label-md text-label-md font-semibold transition-all shadow-sm" data-path="daftar" href="#">
+<span>Daftar Sekarang - Gratis</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 text-white font-label-md text-label-md transition-colors" data-path="integrasi-api" href="#">
+<span class="material-symbols-outlined text-[18px]">api</span>
+<span>Konsultasi Integrasi API</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Script for Tab Switching -->
+<script>
+    (function() {
+      const tabCekOngkir = document.getElementById('tab-cek-ongkir-btn');
+      const tabLacakResi = document.getElementById('tab-lacak-resi-btn');
+      const panelCekOngkir = document.getElementById('panel-cek-ongkir');
+      const panelLacakResi = document.getElementById('panel-lacak-resi');
+
+      if (tabCekOngkir && tabLacakResi && panelCekOngkir && panelLacakResi) {
+        tabCekOngkir.addEventListener('click', function() {
+          tabCekOngkir.classList.add('bg-white', 'text-primary-container', 'font-semibold', 'shadow-sm');
+          tabCekOngkir.classList.remove('text-[#64748B]');
+          
+          tabLacakResi.classList.remove('bg-white', 'text-primary-container', 'font-semibold', 'shadow-sm');
+          tabLacakResi.classList.add('text-[#64748B]');
+
+          panelCekOngkir.classList.remove('hidden');
+          panelLacakResi.classList.add('hidden');
+        });
+
+        tabLacakResi.addEventListener('click', function() {
+          tabLacakResi.classList.add('bg-white', 'text-primary-container', 'font-semibold', 'shadow-sm');
+          tabLacakResi.classList.remove('text-[#64748B]');
+          
+          tabCekOngkir.classList.remove('bg-white', 'text-primary-container', 'font-semibold', 'shadow-sm');
+          tabCekOngkir.classList.add('text-[#64748B]');
+
+          panelLacakResi.classList.remove('hidden');
+          panelCekOngkir.classList.add('hidden');
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest border-t border-surface-container"><div class="max-w-7xl mx-auto px-margin-md lg:px-margin-lg py-margin-lg"><div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-lg pb-margin-lg border-b border-surface-container"><div class="space-y-space-sm md:col-span-1"><div class="flex items-center gap-space-sm"><img alt="LogiTrack Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAivYMOmdjb4QYzDlnvL3Fo-cydvlJ37PX1mlkwkI5jm1h2QwQz1ZmV_JqFiq7575vKSQG4i4Kk28hHXFYs40AzLfJMV0UhCO4HSjoImdHF5ge21dcg7YijWt5SSfLD0XGMCyP0My4_SxsL3y50kv_ICB_XaULY2pA0F7ABURtCqIcZhADWyLHQBhJcSlMaXqfuI_RlDTJP_cAkw9SVFPcCJqswstj17eyPW0D1iGg"/><span class="font-title-md text-title-md text-on-surface">LogiTrack</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Platform agregator logistik terintegrasi untuk pengiriman e-commerce, manajemen COD otomatis, dan pemantauan multi-kurir seluruh Indonesia.</p></div><div><h4 class="font-label-md text-label-md text-on-surface font-semibold mb-space-md">Layanan Utama</h4><ul class="space-y-space-xs"><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="cek-ongkir" href="#">Cek Ongkir</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="lacak-resi" href="#">Lacak Resi</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="verifikasi-resi" href="#">Verifikasi Resi</a></li></ul></div><div><h4 class="font-label-md text-label-md text-on-surface font-semibold mb-space-md">Solusi Bisnis</h4><ul class="space-y-space-xs"><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="layanan-cod" href="#">Layanan COD</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="integrasi-api" href="#">Integrasi API</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="kurir-rekanan" href="#">Kurir Rekanan</a></li></ul></div><div><h4 class="font-label-md text-label-md text-on-surface font-semibold mb-space-md">Bantuan &amp; Legal</h4><ul class="space-y-space-xs"><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="syarat-dan-ketentuan" href="#">Syarat &amp; Ketentuan</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="kebijakan-privasi" href="#">Kebijakan Privasi</a></li><li class="font-body-sm text-body-sm"><a class="text-on-surface-variant hover:text-on-surface transition-colors" data-path="pusat-bantuan" href="#">Pusat Bantuan</a></li></ul></div></div><div class="pt-margin flex flex-col sm:flex-row items-center justify-between gap-space-sm"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2025 LogiTrack Indonesia. Hak cipta dilindungi.</p><div class="flex items-center gap-space-lg text-body-sm text-on-surface-variant"><span class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-secondary"></span> Operasional Normal</span><span>WIB / WITA / WIT</span></div></div></div></footer></body></html>

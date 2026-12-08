@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-tertiary":"#ffffff","primary-fixed":"#e3dfff","surface":"#faf8ff","on-error-container":"#93000a","tertiary-container":"#8f3400","inverse-surface":"#283044","outline":"#777586","on-surface-variant":"#464554","primary":"#2a14b4","surface-container-highest":"#dae2fd","inverse-primary":"#c3c0ff","surface-bright":"#faf8ff","surface-container-low":"#f2f3ff","primary-container":"#4338ca","tertiary-fixed":"#ffdbcd","on-background":"#131b2e","outline-variant":"#c7c4d7","secondary-container":"#86f2e4","inverse-on-surface":"#eef0ff","surface-variant":"#dae2fd","on-primary-container":"#c1beff","on-primary":"#ffffff","error-container":"#ffdad6","on-tertiary-container":"#ffb393","on-secondary":"#ffffff","on-primary-fixed":"#100069","error":"#ba1a1a","on-secondary-container":"#006f66","on-secondary-fixed":"#00201d","on-tertiary-fixed-variant":"#7d2d00","surface-container-high":"#e2e7ff","on-surface":"#131b2e","tertiary-fixed-dim":"#ffb597","secondary-fixed-dim":"#6bd8cb","surface-tint":"#5148d7","secondary":"#006a61","on-secondary-fixed-variant":"#005049","tertiary":"#692400","secondary-fixed":"#89f5e7","background":"#faf8ff","surface-container":"#eaedff","on-tertiary-fixed":"#360f00","surface-container-lowest":"#ffffff","on-primary-fixed-variant":"#372abf","on-error":"#ffffff","surface-dim":"#d2d9f4","primary-fixed-dim":"#c3c0ff"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-lg":"1rem","space-xl":"1.5rem","margin-md":"1.5rem","margin-lg":"2rem","space-xs":"0.25rem","margin":"1rem","space-2xl":"2rem","space-md":"0.75rem","space-sm":"0.5rem","gutter":"1rem","gutter-lg":"1.5rem"},fontFamily:{"headline-xl":["Inter"],"label-md":["Inter"],"headline-xl-mobile":["Inter"],"body-lg":["Inter"],"numeric-table":["Inter"],"title-md":["Inter"],"headline-md":["Inter"],"body-sm":["Inter"],"body-md":["Inter"],"headline-lg":["Inter"],"label-sm":["Inter"]},fontSize:{"headline-xl":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"label-md":["14px",{lineHeight:"20px",fontWeight:"500"}],"headline-xl-mobile":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"700"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"numeric-table":["13px",{lineHeight:"18px",fontWeight:"500"}],"title-md":["16px",{lineHeight:"24px",fontWeight:"600"}],"headline-md":["20px",{lineHeight:"28px",fontWeight:"600"}],"body-sm":["12px",{lineHeight:"16px",fontWeight:"400"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"headline-lg":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"600"}],"label-sm":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-16 px-space-xl flex items-center gap-space-sm"><div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[20px]">local_shipping</span></div><span class="font-headline-md text-headline-md font-bold tracking-tight text-on-surface">LogiTrack</span></div><div class="px-space-md py-space-sm"><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-label-md text-label-md rounded-lg shadow-sm font-semibold"><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="dashboard" href="#">Dashboard</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="buat-pesanan" href="#">Buat Pesanan</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="pesanan-saya" href="#">Pesanan Saya</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="retur-klaim" href="#">Retur &amp; Klaim</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="buku-alamat" href="#">Buku Alamat</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="saldo-cod" href="#">Saldo &amp; COD</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="laporan" href="#">Laporan</a><a class="flex items-center px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-md text-label-md" data-path="pengaturan" href="#">Pengaturan</a></nav></div></div><div class="p-space-md space-y-space-sm"><div class="bg-surface-container-low rounded-lg p-space-md"><div class="flex items-center justify-between mb-space-xs"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">Saldo Aktif</span><span class="material-symbols-outlined text-secondary text-[16px]">payments</span></div><div class="font-headline-md text-headline-md text-on-surface font-semibold">Rp 4.850.000</div><div class="mt-space-xs flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant"><span>Pending COD</span><span class="font-numeric-table text-numeric-table font-semibold text-tertiary">Rp 1.240.000</span></div></div><a class="bg-surface-container rounded-lg p-space-md flex items-center justify-between hover:bg-surface-container-high transition-colors text-on-surface" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary-container text-[20px]">support_agent</span><div><div class="font-label-md text-label-md font-semibold text-on-surface">Bantuan CS</div><div class="font-body-sm text-body-sm text-on-surface-variant">Siap 24/7</div></div></div><span class="material-symbols-outlined text-outline text-[18px]">chevron_right</span></a></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-space-xl flex items-center justify-between"><div class="w-96 flex items-center gap-space-sm bg-surface-container-low px-space-md py-space-xs rounded-lg"><span class="material-symbols-outlined text-outline text-[20px]">search</span><input class="w-full bg-transparent border-0 outline-none text-on-surface font-body-md text-body-md placeholder:text-outline" placeholder="Cari berdasarkan nomor resi..." type="text"/></div><div class="flex items-center gap-space-lg"><button aria-label="Notifikasi" class="relative p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-lowest"></span></button><button class="flex items-center gap-space-md pl-space-md text-left rounded-lg p-space-xs hover:bg-surface-container-high transition-colors"><div class="text-right hidden sm:block"><div class="font-label-md text-label-md font-semibold text-on-surface">Budi Santoso</div><div class="font-body-sm text-body-sm text-on-surface-variant">Toko Berkah Jaya</div></div><div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-on-primary font-label-md font-semibold">BS</div><span class="material-symbols-outlined text-outline text-[18px]">expand_more</span></button></div></header><main class="w-full pt-16 bg-surface px-space-xl py-space-xl"><div class="flex flex-col w-full">
+<!-- Top Breadcrumb & Page Header -->
+<div class="flex flex-col gap-space-xs mb-space-xl">
+<nav class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#">Beranda</a>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Pengaturan</a>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Preferensi Notifikasi</span>
+</nav>
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md mt-space-xs">
+<div>
+<div class="flex items-center gap-space-sm">
+<h1 class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight">
+            Pengaturan Notifikasi &amp; Saluran Komunikasi
+          </h1>
+<span class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+            Koneksi Notifikasi Aktif
+          </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+          Atur kanal pengiriman pemberitahuan otomatis ke WhatsApp dan Email Anda untuk memantau operasional toko secara real-time.
+        </p>
+</div>
+<!-- Quick Status Badges -->
+<div class="flex items-center gap-space-sm self-start lg:self-auto bg-surface-container-low px-space-md py-space-xs rounded-lg shadow-sm">
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span>Gateway: <strong class="font-semibold text-secondary">Normal (99.98%)</strong></span>
+</div>
+<span class="text-outline-variant font-light">•</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Latensi: 1.2s</span>
+</div>
+</div>
+</div>
+<!-- Two Column Layout -->
+<div class="grid grid-cols-12 gap-gutter-lg">
+<!-- LEFT COLUMN: Secondary Sub-navigation (4 cols desktop, 12 cols mobile) -->
+<div class="col-span-12 xl:col-span-4 lg:col-span-4 flex flex-col gap-space-lg">
+<!-- Secondary Menu Box -->
+<div class="bg-surface-container-lowest rounded-lg shadow-sm p-space-md">
+<span class="px-space-md font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold block mb-space-sm">
+          Navigasi Pengaturan
+        </span>
+<nav class="flex flex-col gap-1">
+<!-- Item 1: Profil -->
+<a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors group" href="#">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-outline group-hover:text-on-surface">storefront</span>
+<div>
+<div class="font-label-md text-label-md font-semibold text-on-surface">Profil Toko</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Informasi dasar &amp; kontak</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+</a>
+<!-- Item 2: Keamanan -->
+<a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors group" href="#">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-outline group-hover:text-on-surface">shield</span>
+<div>
+<div class="font-label-md text-label-md font-semibold text-on-surface">Keamanan</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Kata sandi &amp; 2FA</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+</a>
+<!-- Item 3: Notifikasi (ACTIVE) -->
+<a class="flex items-center justify-between px-space-md py-space-sm rounded-lg bg-primary-container text-on-primary shadow-sm" href="#">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-on-primary/10 flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[20px]">notifications_active</span>
+</div>
+<div>
+<div class="font-label-md text-label-md font-semibold text-on-primary">Notifikasi</div>
+<div class="font-body-sm text-body-sm text-on-primary-container">WhatsApp, email, webhooks</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-on-primary">arrow_forward</span>
+</a>
+<!-- Item 4: Preferensi Pengiriman -->
+<a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors group" href="#">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-outline group-hover:text-on-surface">local_shipping</span>
+<div>
+<div class="font-label-md text-label-md font-semibold text-on-surface">Preferensi Pengiriman</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Mitra kurir default &amp; pick-up</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+</a>
+<!-- Item 5: Rekening Pencairan -->
+<a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors group" href="#">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-outline group-hover:text-on-surface">account_balance</span>
+<div>
+<div class="font-label-md text-label-md font-semibold text-on-surface">Rekening Pencairan</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Rekening bank &amp; auto-settlement</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+</a>
+</nav>
+</div>
+<!-- Verified Channels Card -->
+<div class="bg-surface-container-lowest rounded-lg shadow-sm p-space-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs font-title-md text-title-md font-semibold text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[20px]">hub</span>
+<span>Saluran Terhubung</span>
+</div>
+<span class="font-body-sm text-body-sm px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-medium">2 Saluran</span>
+</div>
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<!-- WhatsApp Channel item -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-secondary shadow-xs shrink-0">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">WhatsApp Utama</span>
+<span class="inline-flex items-center gap-1 font-numeric-table text-numeric-table text-secondary font-semibold bg-secondary-container/40 px-1.5 py-0.5 rounded">
+<span class="material-symbols-outlined text-[12px]">check_circle</span>
+                  Terverifikasi
+                </span>
+</div>
+<div class="font-numeric-table text-numeric-table font-semibold text-on-surface mt-0.5 truncate">
+                +62 812-9876-5432
+              </div>
+</div>
+</div>
+<!-- Email Channel item -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary-container shadow-xs shrink-0">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center justify-between gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Email Resmi</span>
+<span class="inline-flex items-center gap-1 font-numeric-table text-numeric-table text-secondary font-semibold bg-secondary-container/40 px-1.5 py-0.5 rounded">
+<span class="material-symbols-outlined text-[12px]">check_circle</span>
+                  Terverifikasi
+                </span>
+</div>
+<div class="font-numeric-table text-numeric-table font-semibold text-on-surface mt-0.5 truncate">
+                budi.santoso@berkahjaya.id
+              </div>
+</div>
+</div>
+</div>
+<a class="mt-space-xs inline-flex items-center justify-between p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors text-primary font-label-md text-label-md font-semibold" href="#">
+<span>Ubah Tujuan Kontak di Profil Akun</span>
+<span class="material-symbols-outlined text-[18px]">trending_flat</span>
+</a>
+</div>
+<!-- Quota / Spam Advisory Card -->
+<div class="bg-gradient-to-br from-surface-container-low to-surface-container rounded-lg p-space-xl flex flex-col gap-space-sm shadow-sm relative overflow-hidden">
+<div class="flex items-center gap-space-sm text-primary-container">
+<span class="material-symbols-outlined text-[22px]">smart_toy</span>
+<h2 class="font-title-md text-title-md font-semibold text-on-surface">Optimasi Cerdas Kuota</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          LogiTrack memprioritaskan ringkasan instan untuk mencegah penumpukan pesan pada jam sibuk pick-up (16:00 - 19:00 WIB) sehingga paket penting tetap terpantau tanpa spamming.
+        </p>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm mt-space-xs">
+<span class="material-symbols-outlined text-secondary text-[16px]">task_alt</span>
+<span>Sesuai standar Meta Cloud &amp; SPF/DKIM</span>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Main Content Canvas (8 cols desktop, 12 cols mobile) -->
+<div class="col-span-12 xl:col-span-8 lg:col-span-8 flex flex-col gap-space-xl">
+<!-- Card: Notification Matrix Table -->
+<div class="bg-surface-container-lowest rounded-lg shadow-sm flex flex-col overflow-hidden">
+<!-- Matrix Header -->
+<div class="p-space-xl flex flex-col sm:flex-row sm:items-center justify-between gap-space-md bg-surface-container-lowest">
+<div class="flex flex-col">
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface">
+              Matriks Pemberitahuan Otomatis
+            </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+              Tentukan peristiwa logistik mana saja yang ingin Anda terima melalui WhatsApp instan dan ringkasan Email.
+            </p>
+</div>
+<div class="flex items-center gap-space-xs self-start sm:self-auto shrink-0">
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold transition-colors flex items-center gap-1 shadow-xs" id="btn-enable-all">
+<span class="material-symbols-outlined text-[16px]">check</span>
+              Aktifkan Semua
+            </button>
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-error font-label-sm text-label-sm font-semibold transition-colors flex items-center gap-1 shadow-xs" id="btn-disable-all">
+<span class="material-symbols-outlined text-[16px]">close</span>
+              Nonaktifkan Semua
+            </button>
+</div>
+</div>
+<!-- Notification Matrix Table Container -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="py-space-md px-space-xl font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold w-7/12">
+                  Jenis Pemberitahuan
+                </th>
+<th class="py-space-md px-space-md font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold text-center w-2.5/12">
+<div class="inline-flex items-center justify-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>WhatsApp</span>
+</div>
+</th>
+<th class="py-space-md px-space-md font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold text-center w-2.5/12">
+<div class="inline-flex items-center justify-center gap-1.5 text-primary-container">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+<span>Email</span>
+</div>
+</th>
+</tr>
+</thead>
+<tbody class="divide-y-0">
+<!-- Row 1: Status Pengiriman -->
+<tr class="hover:bg-surface-container-low/60 transition-colors bg-surface-container-lowest">
+<td class="py-space-lg px-space-xl align-top">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md font-semibold text-on-surface">Status pengiriman</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+                        Pembaruan saat resi dicetak, paket di-pick up kurir, dan paket berhasil diterima (Delivered).
+                      </p>
+<div class="flex items-center gap-2 mt-1.5">
+<span class="font-numeric-table text-numeric-table px-1.5 py-0.5 rounded bg-surface-container font-medium text-on-surface-variant">Kurir A / B / C</span>
+<span class="font-numeric-table text-numeric-table text-on-surface-variant">Update real-time webhook</span>
+</div>
+</div>
+</div>
+</td>
+<td class="py-space-lg px-space-md text-center align-middle">
+<label class="relative inline-flex items-center cursor-pointer select-none">
+<input checked="" class="sr-only peer toggle-input" data-channel="wa" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</td>
+<td class="py-space-lg px-space-md text-center align-middle">
+<label class="relative inline-flex items-center cursor-pointer select-none">
+<input checked="" class="sr-only peer toggle-input" data-channel="email" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</td>
+</tr>
+<!-- Row 2: Kendala Pengantaran -->
+<tr class="hover:bg-surface-container-low/60 transition-colors bg-surface-container-low/20">
+<td class="py-space-lg px-space-xl align-top">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-tertiary-fixed flex items-center justify-center text-tertiary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-title-md text-title-md font-semibold text-on-surface">Kendala pengantaran</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-error-container text-on-error-container font-semibold">
+                          Disarankan Segera Tindak
+                        </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+                        Peringatan darurat saat alamat tidak ditemukan, rumah kosong, atau penerima minta reschedule.
+                      </p>
+</div>
+</div>
+</td>
+<td class="py-space-lg px-space-md text-center align-middle">
+<label class="relative inline-flex items-center cursor-pointer select-none">
+<input checked="" class="sr-only peer toggle-input" data-channel="wa" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</td>
+<td class="py-space-lg px-space-md text-center align-middle">
+<label class="relative inline-flex items-center cursor-pointer select-none">
+<input checked="" class="sr-only peer toggle-input" data-channel="email" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</td>
+</tr>
+<!-- Row 3: Konfirmasi Risiko COD -->
+<tr class="hover:bg-surface-container-low/60 transition-colors bg-surface-container-lowest">
+<td class="py-space-lg px-space-xl align-top">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-title-md text-title-md font-semibold text-on-surface">Konfirmasi risiko COD</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container text-on-surface-variant font-medium">AI Scoring</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+                        Peringatan otomatis dari sistem skor risiko saat pesanan COD memiliki riwayat retur tinggi.
+                      </p>
+</div>
+</div>
+</td>
+<td class="py-space-lg px-space-md text-center align-middle">
+<label class="relative inline-flex items-center cursor-pointer select-none">
+<input checked="" class="sr-only peer toggle-input" data-channel="wa" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</td>
+<td class="py-space-lg px-space-md text-center align-middle">
+<label class="relative inline-flex items-center cursor-pointer select-none">
+<input class="sr-only peer toggle-input" data-channel="email" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</td>
+</tr>
+<!-- Row 4: COD Cair -->
+<tr class="hover:bg-surface-container-low/60 transition-colors bg-surface-container-low/20">
+<td class="py-space-lg px-space-xl align-top">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-secondary-container/40 flex items-center justify-center text-secondary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">payments</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-title-md text-title-md font-semibold text-on-surface">COD cair</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-secondary-container/30 text-on-secondary-container font-semibold">SLA H+0</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+                        Notifikasi pencairan dana penagihan COD berhasil masuk ke saldo aktif toko Anda (H+0).
+                      </p>
+</div>
+</div>
+</td>
+<td class="py-space-lg px-space-md text-center align-middle">
+<label class="relative inline-flex items-center cursor-pointer select-none">
+<input checked="" class="sr-only peer toggle-input" data-channel="wa" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</td>
+<td class="py-space-lg px-space-md text-center align-middle">
+<label class="relative inline-flex items-center cursor-pointer select-none">
+<input checked="" class="sr-only peer toggle-input" data-channel="email" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</td>
+</tr>
+<!-- Row 5: Status Klaim -->
+<tr class="hover:bg-surface-container-low/60 transition-colors bg-surface-container-lowest">
+<td class="py-space-lg px-space-xl align-top">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">assignment_turned_in</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md font-semibold text-on-surface">Status klaim</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+                        Kabar investigasi klaim paket rusak/hilang, persetujuan ganti rugi, atau transfer kompensasi.
+                      </p>
+</div>
+</div>
+</td>
+<td class="py-space-lg px-space-md text-center align-middle">
+<label class="relative inline-flex items-center cursor-pointer select-none">
+<input checked="" class="sr-only peer toggle-input" data-channel="wa" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</td>
+<td class="py-space-lg px-space-md text-center align-middle">
+<label class="relative inline-flex items-center cursor-pointer select-none">
+<input checked="" class="sr-only peer toggle-input" data-channel="email" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Additional Settings Section -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+<!-- Setting 1: Digest Schedule -->
+<div class="bg-surface-container-lowest rounded-lg p-space-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-space-sm mb-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">schedule_send</span>
+</div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface">
+                Ringkasan Laporan Harian (Digest)
+              </h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Kompilasi ringkasan pengiriman, paket sukses COD, dan isu retur yang dikirim otomatis via Email.
+            </p>
+<!-- Radio choices -->
+<div class="mt-space-md flex flex-col gap-space-sm">
+<label class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input checked="" class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="digest_schedule" type="radio" value="pagi"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Pagi hari (08:00 WIB)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Ideal untuk perencanaan gudang harian</span>
+</div>
+</label>
+<label class="flex items-center gap-space-sm p-space-sm rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container transition-colors">
+<input class="w-4 h-4 text-primary-container border-outline focus:ring-primary-container" name="digest_schedule" type="radio" value="sore"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Sore hari (17:00 WIB)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Evaluasi penutupan pengiriman toko</span>
+</div>
+</label>
+</div>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface font-medium">Kirim Ringkasan Email Aktif</span>
+<label class="relative inline-flex items-center cursor-pointer select-none">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-surface-variant after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+</div>
+<!-- Setting 2: Emergency Contact Pick-Up -->
+<div class="bg-surface-container-lowest rounded-lg p-space-xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-space-sm mb-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">contact_phone</span>
+</div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface">
+                Kontak Darurat Pick-Up Gudang
+              </h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Nomor staf staf gudang khusus koordinasi langsung dengan armada Kurir A, Kurir B, Kurir C saat penjemputan paket.
+            </p>
+<div class="mt-space-md flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm font-semibold text-on-surface">Nomor WhatsApp Staf Gudang</label>
+<div class="flex items-center bg-surface-container-low rounded-lg px-space-md py-space-xs">
+<span class="font-numeric-table text-numeric-table font-semibold text-on-surface-variant pr-space-xs">+62</span>
+<input class="w-full bg-transparent border-0 outline-none font-numeric-table text-numeric-table font-medium text-on-surface" placeholder="812-xxxx-xxxx" type="text" value="821-4455-8899"/>
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Nama Petugas: <strong>Dimas Prayogo (Kepala Gudang)</strong>
+</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-md flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant bg-surface-container-low/60 p-space-sm rounded-lg">
+<span class="material-symbols-outlined text-outline text-[16px]">info</span>
+<span>Kurir mitra akan menghubungi nomor ini jika pintu gudang terkunci atau kendala cuaca.</span>
+</div>
+</div>
+</div>
+<!-- Action Footer Bar -->
+<div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-numeric-table text-numeric-table text-on-surface-variant">
+            Terakhir disinkronkan: <strong class="text-on-surface font-semibold">Hari ini, 15:40 WIB</strong>
+</span>
+</div>
+<div class="flex items-center gap-space-md self-end sm:self-auto">
+<button class="px-space-lg py-space-xs h-10 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors shadow-xs" id="btn-reset">
+            Kembalikan ke Default
+          </button>
+<button class="px-space-xl py-space-xs h-10 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md font-semibold transition-all shadow-md flex items-center gap-space-xs" id="btn-save">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Simpan Preferensi Notifikasi</span>
+</button>
+</div>
+</div>
+<!-- Toast Notification Alert (Hidden by default, triggered on save) -->
+<div class="hidden fixed bottom-6 right-6 z-50 bg-inverse-surface text-inverse-on-surface px-space-xl py-space-md rounded-lg shadow-xl flex items-center gap-space-md animate-bounce" id="save-toast">
+<div class="w-8 h-8 rounded-full bg-secondary flex items-center justify-center text-on-secondary">
+<span class="material-symbols-outlined text-[18px]">done_all</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold">Perubahan Berhasil Disimpan</span>
+<span class="font-body-sm text-body-sm text-inverse-on-surface/80">Kanal WhatsApp &amp; Email telah diperbarui di sistem.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const btnEnableAll = document.getElementById('btn-enable-all');
+    const btnDisableAll = document.getElementById('btn-disable-all');
+    const toggleInputs = document.querySelectorAll('.toggle-input');
+    const btnSave = document.getElementById('btn-save');
+    const btnReset = document.getElementById('btn-reset');
+    const toast = document.getElementById('save-toast');
+
+    if (btnEnableAll) {
+      btnEnableAll.addEventListener('click', function() {
+        toggleInputs.forEach(input => input.checked = true);
+      });
+    }
+
+    if (btnDisableAll) {
+      btnDisableAll.addEventListener('click', function() {
+        toggleInputs.forEach(input => input.checked = false);
+      });
+    }
+
+    if (btnReset) {
+      btnReset.addEventListener('click', function() {
+        // Default values per specs:
+        // 1: WA ON, Email ON
+        // 2: WA ON, Email ON
+        // 3: WA ON, Email OFF
+        // 4: WA ON, Email ON
+        // 5: WA ON, Email ON
+        const defaults = [
+          [true, true],
+          [true, true],
+          [true, false],
+          [true, true],
+          [true, true]
+        ];
+        
+        const rows = document.querySelectorAll('tbody tr');
+        rows.forEach((row, idx) => {
+          if (defaults[idx]) {
+            const inputs = row.querySelectorAll('.toggle-input');
+            if (inputs[0]) inputs[0].checked = defaults[idx][0];
+            if (inputs[1]) inputs[1].checked = defaults[idx][1];
+          }
+        });
+      });
+    }
+
+    if (btnSave) {
+      btnSave.addEventListener('click', function() {
+        if (!toast) return;
+        toast.classList.remove('hidden');
+        setTimeout(() => {
+          toast.classList.add('hidden');
+        }, 3200);
+      });
+    }
+  })();
+</script></main></div></body></html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>LogiTrack Indonesian Logistics Portal — Cek Alamat Otomatis</title>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#faf8ff] text-[#131b2e] font-['Inter',sans-serif] min-h-screen p-6 md:p-10">
+  <main class="max-w-5xl mx-auto space-y-8">
+    <header class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-[#e2e7ff] flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="space-y-2">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#86f2e4]/50 text-[#005049] text-xs font-bold uppercase tracking-wider">
+          <span class="material-symbols-outlined text-[16px]">verified_user</span>
+          Fitur Baru Aktif: Cek Alamat Otomatis &amp; Anti-Fiktif
+        </div>
+        <h1 class="text-2xl md:text-3xl font-bold tracking-tight">LogiTrack Indonesian Logistics Portal</h1>
+        <p class="text-sm text-[#464554] max-w-2xl">
+          Sistem validasi otomatis yang memberi peringatan apabila alamat jalan atau kode pos 5 digit belum lengkap, tidak sesuai kecamatan/kota, maupun terindikasi alamat kosong atau fiktif sebelum paket dikirim.
+        </p>
+      </div>
+      <a class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#4338ca] hover:bg-[#2a14b4] text-white text-sm font-semibold shadow-sm transition-colors shrink-0" href="stitch_logitrack_indonesian_logistics_portal/logitrack_buku_alamat/code.html#import-modal">
+        <span class="material-symbols-outlined text-[18px]">fact_check</span>
+        <span>Buka Impor CSV &amp; Cek Alamat</span>
+      </a>
+    </header>
+
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <a class="group bg-white rounded-xl p-6 shadow-sm border-2 border-[#4338ca]/30 hover:border-[#4338ca] transition-all flex flex-col justify-between gap-4" href="stitch_logitrack_indonesian_logistics_portal/logitrack_buku_alamat/code.html">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-0.5 rounded-full bg-[#e3dfff] text-[#2a14b4] text-xs font-bold">Utama — Sesuai Screenshot</span>
+            <span class="material-symbols-outlined text-[#4338ca] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+          </div>
+          <h2 class="text-lg font-bold">1. Buku Alamat &amp; Impor Alamat Massal CSV</h2>
+          <p class="text-sm text-[#464554]">
+            Pemindaian real-time baris CSV (termasuk kasus <strong>Kevin Wijaya — Kode Pos Kosong</strong> &amp; deteksi alamat fiktif), tombol <strong>Perbaiki Cepat</strong> langsung di tabel, pencarian kode pos resmi, serta penahan pra-kirim.
+          </p>
+        </div>
+        <span class="text-xs font-semibold text-[#006a61] flex items-center gap-1">
+          <span class="material-symbols-outlined text-[16px]">check_circle</span> Siap diuji langsung
+        </span>
+      </a>
+
+      <a class="group bg-white rounded-xl p-6 shadow-sm border border-[#e2e7ff] hover:border-[#4338ca] transition-all flex flex-col justify-between gap-4" href="stitch_logitrack_indonesian_logistics_portal/logitrack_buat_pesanan_langkah_1_2/code.html">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-0.5 rounded-full bg-[#86f2e4]/60 text-[#005049] text-xs font-bold">Gatekeeper Pra-Kirim</span>
+            <span class="material-symbols-outlined text-[#4338ca] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+          </div>
+          <h2 class="text-lg font-bold">2. Buat Pesanan Baru (Langkah 1 &amp; 2)</h2>
+          <p class="text-sm text-[#464554]">
+            Skor kelengkapan alamat 0–100% real-time, saran wilayah &amp; kode pos resmi Pos Indonesia, simulasi uji 1-klik, dan modal peringatan yang menahan paket jika alamat kosong, tanpa kode pos, atau fiktif.
+          </p>
+        </div>
+        <span class="text-xs font-semibold text-[#006a61] flex items-center gap-1">
+          <span class="material-symbols-outlined text-[16px]">check_circle</span> Proteksi sebelum paket dikirim
+        </span>
+      </a>
+
+      <a class="group bg-white rounded-xl p-6 shadow-sm border border-[#e2e7ff] hover:border-[#4338ca] transition-all flex flex-col justify-between gap-4" href="stitch_logitrack_indonesian_logistics_portal/logitrack_buat_pesanan_langkah_3_pembayaran_risiko/code.html">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-0.5 rounded-full bg-[#eaedff] text-[#4338ca] text-xs font-bold">Risk Shield</span>
+            <span class="material-symbols-outlined text-[#4338ca] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+          </div>
+          <h2 class="text-lg font-bold">3. Pembayaran &amp; Analisis Risiko COD (Langkah 3)</h2>
+          <p class="text-sm text-[#464554]">
+            Menampilkan ringkasan status Cek Alamat Otomatis pada panel LogiTrack Risk Shield dan menahan penerbitan nomor resi bila alamat tujuan belum valid.
+          </p>
+        </div>
+      </a>
+
+      <a class="group bg-white rounded-xl p-6 shadow-sm border border-[#e2e7ff] hover:border-[#4338ca] transition-all flex flex-col justify-between gap-4" href="stitch_logitrack_indonesian_logistics_portal/logitrack_pengaturan_preferensi_pengiriman/code.html">
+        <div class="space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-0.5 rounded-full bg-[#eaedff] text-[#4338ca] text-xs font-bold">Konfigurasi</span>
+            <span class="material-symbols-outlined text-[#4338ca] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+          </div>
+          <h2 class="text-lg font-bold">4. Pengaturan Preferensi &amp; Cek Alamat Otomatis</h2>
+          <p class="text-sm text-[#464554]">
+            Atur kebijakan wajib kode pos 5 digit, pemblokiran otomatis alamat kosong/fiktif, dan rekomendasi wilayah resmi yang tersinkronisasi lintas halaman.
+          </p>
+        </div>
+      </a>
+    </section>
+  </main>
+</body>
+</html>
