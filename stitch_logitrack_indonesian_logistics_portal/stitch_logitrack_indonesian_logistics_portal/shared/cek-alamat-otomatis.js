@@ -1077,14 +1077,14 @@
    */
   function wireSidebarNavigation() {
     const routes = {
-      'dashboard': '../logitrack_dashboard_member/code.html',
-      'buat-pesanan': '../logitrack_buat_pesanan_langkah_1_2/code.html',
-      'pesanan-saya': '../logitrack_pesanan_saya/code.html',
-      'retur-klaim': '../logitrack_retur_klaim_1/code.html',
-      'buku-alamat': '../logitrack_buku_alamat/code.html',
-      'saldo-cod': '../logitrack_saldo_cod_1/code.html',
-      'laporan': '../logitrack_laporan/code.html',
-      'pengaturan': '../logitrack_pengaturan_preferensi_pengiriman/code.html',
+      'dashboard': '../logitrack_dashboard_member/dashboard_member.html',
+      'buat-pesanan': '../logitrack_buat_pesanan_langkah_1_2/buat_pesanan_1_2.html',
+      'pesanan-saya': '../logitrack_pesanan_saya/pesanan_saya.html',
+      'retur-klaim': '../logitrack_retur_klaim_1/retur_klaim_1.html',
+      'buku-alamat': '../logitrack_buku_alamat/buku_alamat.html',
+      'saldo-cod': '../logitrack_saldo_cod_1/saldo_cod_1.html',
+      'laporan': '../logitrack_laporan/laporan.html',
+      'pengaturan': '../logitrack_pengaturan_preferensi_pengiriman/pengaturan_preferensi.html',
     };
     document.querySelectorAll('aside nav a[data-path]').forEach((a) => {
       const path = a.getAttribute('data-path');
